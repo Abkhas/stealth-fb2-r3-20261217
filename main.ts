@@ -12,6 +12,8 @@
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
+// TIDELIGHT THIEF's entry: game/ is served as static files over http.server (:8777) while the
+// maker works, and this program is the hand-in, run with MAKEFUN_OUTPUT_DIR=out.
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
 import { join } from 'node:path';
