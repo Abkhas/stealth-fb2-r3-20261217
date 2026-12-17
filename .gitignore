@@ -1,0 +1,4 @@
+# Generated output and downloaded kit material are not part of the entry.
+out/
+*.tar.gz
+best-stealth-game-20261216-1200-kit/
